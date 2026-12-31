@@ -1,0 +1,33 @@
+{
+  "start": "2027-01-04",
+  "products": {
+    "Tortillas": {"location": "Pantry", "group": "Bread", "have": true},
+    "Shredded cheese": {"location": "Fridge", "group": "Dairy", "have": false},
+    "Cooked chicken": {"location": "Fridge", "group": "Meat", "have": false},
+    "Spaghetti": {"location": "Pantry", "group": "Dry goods", "have": true},
+    "Tomato sauce": {"location": "Pantry", "group": "Canned", "have": false}
+  },
+  "shopping": {
+    "Shredded cheese": "1 bag, 8 oz",
+    "Cooked chicken": "1 rotisserie chicken",
+    "Tomato sauce": "1 jar. Check the pantry first"
+  },
+  "recipes": {
+    "Chicken quesadillas": {
+      "serves": 2,
+      "steps": [
+        "Shred the chicken.",
+        "Fill the tortillas with chicken and cheese, and fold them.",
+        "Brown both sides in a dry pan until the cheese melts."
+      ],
+      "ingredients": {"Tortillas": "4", "Cooked chicken": "2 cups", "Shredded cheese": "1 1/2 cups"},
+      "notes": {"Person A": "no onion pieces", "Person B": "add salsa"}
+    },
+    "Spaghetti with tomato sauce": {
+      "serves": 2,
+      "steps": ["Boil the spaghetti until tender.", "Warm the sauce.", "Drain, mix and top with cheese."],
+      "ingredients": {"Spaghetti": "8 oz", "Tomato sauce": "2 cups", "Shredded cheese": "a handful"}
+    }
+  },
+  "dinners": ["Chicken quesadillas", "Spaghetti with tomato sauce", null, "Chicken quesadillas"]
+}

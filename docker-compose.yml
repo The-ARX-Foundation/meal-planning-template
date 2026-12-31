@@ -1,0 +1,14 @@
+# Grocy on this computer only. See "Reach it from your phone" in the README before changing the port line.
+services:
+  grocy:
+    image: lscr.io/linuxserver/grocy:4.8.0
+    container_name: grocy
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - TZ=Etc/UTC
+    volumes:
+      - ./grocy-config:/config
+    ports:
+      - "127.0.0.1:9283:80"
+    restart: unless-stopped
